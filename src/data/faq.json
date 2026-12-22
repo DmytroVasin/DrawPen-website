@@ -14,7 +14,7 @@
     },
     {
       "title": "Can I configure keyboard shortcuts?",
-      "content": "Yes. The application includes a settings interface where global activation shortcuts and tool-specific keybindings can be customized."
+      "content": "You can customize the global shortcut that switches between Draw Mode and Pointer Mode in Settings. Tool shortcuts are fixed and work without Ctrl or Cmd in Draw Mode."
     },
     {
       "title": "How can I report an issue or request a new feature?",
@@ -30,7 +30,7 @@
     },
     {
       "title": "What drawing tools are included?",
-      "content": "The application provides Pen, Shapes, Text, Highlighter, Laser and Eraser tools. Each tool can be activated using number-key shortcuts."
+      "content": "The application provides Pen, Shapes, Text, Highlighter, Laser and Eraser tools. In Draw Mode, press the corresponding tool key without Ctrl or Cmd (for example, A for Arrow, P for Pen, or B for Brush)."
     },
     {
       "title": "How can I adjust stroke color or thickness?",
